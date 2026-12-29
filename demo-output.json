@@ -1,0 +1,32 @@
+{
+  "agent": "receipts",
+  "checked_at": "2026-12-29T13:04:09.964248+00:00",
+  "lanes": [
+    {
+      "name": "Fly.io Hack-mas",
+      "url": "https://fly.io/hackmas/",
+      "prize": "$2,500 grand",
+      "live": true,
+      "deadline_hints": [
+        "Dec 2",
+        "December 2",
+        "January 1"
+      ],
+      "regional_block": false
+    },
+    {
+      "name": "Injective Treasure Hunt",
+      "url": "https://injective.com/blog/2026-multichain-treasure-hunt",
+      "prize": "$5,000 draw",
+      "live": true,
+      "deadline_hints": [
+        "Dec 2",
+        "December 1",
+        "December 2"
+      ],
+      "regional_block": false
+    }
+  ],
+  "connector_used": false,
+  "approval_gate": "human approves before any post, submit, or spend"
+}
